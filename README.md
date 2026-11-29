@@ -134,7 +134,7 @@
   <a href="https://www.linkedin.com/in/krishna-prajapat-k2102"><img src="https://img.shields.io/badge/LinkedIn-1d4ed8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/Krishnaa-21"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="mailto:krishnaaaprajpattt@gmail.com"><img src="https://img.shields.io/badge/Email-0e7490?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="[ADD LINK]"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=22d3ee" alt="Portfolio" /></a>
+  <a href="[https://krishna-prajapat.vercel.app/]"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=22d3ee" alt="Portfolio" /></a>
 </p>
 
 <p align="center">

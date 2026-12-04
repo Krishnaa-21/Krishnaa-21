@@ -47,4 +47,4 @@ Bilingual (English / हिन्दी) campus sustainability platform with adm
 
 ---
 
-Member of AWS Student Builders Group · Team Thunderbytes · Chess player ♟️ · English & हिन्दी
+Member of AWS Student Builders Group · Team Thunderbytes · Chess player ♟️ 

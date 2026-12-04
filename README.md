@@ -170,13 +170,6 @@
 
 <img src="https://streak-stats.demolab.com?user=Krishnaa-21&theme=tokyonight&hide_border=true&background=0d1117&ring=3ddc84&fire=3ddc84&currStreakLabel=3ddc84" alt="streak" />
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Krishnaa-21&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=3ddc84&line=3ddc84&point=ffffff" alt="activity graph" width="95%" />
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Krishnaa-21&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="trophies" />
 
 </div>
 
